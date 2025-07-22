@@ -7,3 +7,7 @@
 ## 診断結果
 
 [こちら](Results)
+
+### ゲームへのリンク
+
+[こちらのリンクから遊べます](https://ka0420.github.io/assessment/)
